@@ -1,0 +1,6 @@
+name: LemonSmallCap
+version: 1.0.0
+main: com.lemonmc.lemonsmallcap.LemonSmallCapPlugin
+api-version: '1.21'
+softdepend:
+  - PlaceholderAPI
